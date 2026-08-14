@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi 👋 I'm Mohamed Silmy
 
-<!--
-**silmymaster/silmymaster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack Developer who enjoys building SaaS products,
+automation tools, and web applications.
 
-Here are some ideas to get you started:
+🛠 Tech I work with
+React • Next.js • Node.js • TypeScript
+AWS • Supabase • Firebase • PostgreSQL
+GraphQL • Stripe • Puppeteer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently building
+SaaS products and automation tools
+
+📫 Connect with me
+LinkedIn | Website
